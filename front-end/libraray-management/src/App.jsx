@@ -84,7 +84,7 @@ function App() {
 
   return (
     <div className="container">
-      <h2>📚 Library Management</h2>
+      <h2> Library Management</h2>
 
       {/* Search */}
       <input
